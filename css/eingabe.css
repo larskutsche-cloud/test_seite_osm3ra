@@ -1,0 +1,5 @@
+/* Eingabe fuer die Tailwind-CLI -> css/site.css (siehe BAUEN.md).
+   Seitenspezifische Gestaltung steht in css/seite-*.css, Schriften in css/schriften.css. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
