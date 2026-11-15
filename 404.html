@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth scroll-pt-24">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seite nicht gefunden | osmera</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Schriften, Symbole und Gestaltung: alles selbst gehostet (keine Anfragen an Dritte); Bauanleitung in BAUEN.md -->
+    <link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/schriften.css">
+    <link rel="stylesheet" href="/css/seite-recht.css">
+    <link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="font-sans text-slate-800 selection:bg-osmera-blue selection:text-white flex flex-col min-h-screen">
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="fixed w-full z-50 top-4 px-4 sm:px-6 flex justify-center pointer-events-none transition-all duration-300" id="nav-wrapper">
+        <nav class="glass-nav rounded-full px-6 py-3 flex items-center justify-between w-full max-w-4xl pointer-events-auto transition-transform" id="navbar">
+            <a href="/index.html" class="flex-shrink-0 flex items-center gap-2.5 cursor-pointer">
+                <div class="nav-logo-circle w-7 h-7 rounded-full border-2 border-current flex items-center justify-center">
+                    <div class="w-6 h-6 rounded-full flex items-center justify-center">
+                        <div class="w-5 h-5 rounded-full border-2 border-current transition-colors flex items-center justify-center"></div>
+                    </div>
+                </div>
+                <span class="nav-logo-text font-logo font-bold text-[1.7rem] text-slate-900 tracking-tight transition-colors duration-300 inline-block transform -translate-y-[2.3px]">
+                    osmera
+                </span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-5 mx-4 lg:space-x-8 lg:mx-8">
+                <a href="/index.html#loesung" class="nav-link whitespace-nowrap text-slate-600 hover:text-osmera-blue transition-colors duration-300 font-medium text-sm">Die Lösung</a>
+                <a href="/index.html#vorteile" class="nav-link whitespace-nowrap text-slate-600 hover:text-osmera-blue transition-colors duration-300 font-medium text-sm">Ihr Mehrwert</a>
+                <a href="/index.html#module" class="nav-link whitespace-nowrap text-slate-600 hover:text-osmera-blue transition-colors duration-300 font-medium text-sm">Die Plattform</a>
+                <a href="/index.html#sicherheit" class="nav-link whitespace-nowrap text-slate-600 hover:text-osmera-blue transition-colors duration-300 font-medium text-sm">Sicherheit</a>
+            </div>
+
+            <div class="hidden md:block">
+                <a href="/index.html#kontakt" class="bg-osmera-blue hover:bg-sky-700 text-white px-5 py-2 rounded-full font-medium transition-colors shadow-sm text-sm">
+                    Pilotprojekt
+                </a>
+            </div>
+
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="mobile-btn text-slate-600 hover:text-osmera-blue focus:outline-none p-2 transition-colors duration-300" aria-label="Menü öffnen">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <div id="mobile-menu" class="hidden fixed top-20 left-4 right-4 z-40 glass-card rounded-2xl shadow-xl overflow-hidden md:hidden">
+        <div class="px-4 py-4 space-y-2">
+            <a href="/index.html#loesung" class="block px-3 py-3 text-slate-700 hover:bg-slate-100/50 rounded-xl font-medium">Die Lösung</a>
+            <a href="/index.html#vorteile" class="block px-3 py-3 text-slate-700 hover:bg-slate-100/50 rounded-xl font-medium">Ihr Mehrwert</a>
+            <a href="/index.html#module" class="block px-3 py-3 text-slate-700 hover:bg-slate-100/50 rounded-xl font-medium">Die Plattform</a>
+            <a href="/index.html#sicherheit" class="block px-3 py-3 text-slate-700 hover:bg-slate-100/50 rounded-xl font-medium">Sicherheit</a>
+            <a href="/index.html#kontakt" class="block px-3 py-3 bg-osmera-blue/10 text-osmera-blue text-center rounded-xl font-bold mt-4">Pilotkunde werden</a>
+        </div>
+    </div>
+
+    <main class="flex-grow pt-32 pb-24 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-osmera-blue font-bold tracking-wider uppercase text-lg mb-2 block">Fehler 404</span>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Seite nicht gefunden</h1>
+            </div>
+            <div class="glass-card rounded-3xl p-8 md:p-12 text-slate-700 space-y-6 leading-relaxed border-t-4 border-osmera-blue shadow-lg text-center">
+                <p class="font-medium">Die gewünschte Seite existiert nicht oder wurde verschoben.</p>
+                <p><a href="/index.html" class="inline-block bg-osmera-blue hover:bg-sky-700 text-white px-6 py-2.5 rounded-full font-medium transition-colors shadow-sm text-sm">Zur Startseite</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="relative z-10 px-2 pt-8 mt-8">
+        <div class="max-w-[1264px] mx-auto rounded-t-[1.75rem] lg:rounded-t-[2rem] bg-white/70 backdrop-blur-xl border-x border-t border-white shadow-xl">
+            <div class="max-w-[1184px] mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="pt-8 lg:pt-9 pb-3 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-6">
+                <div class="col-span-1">
+                    <div class="flex items-center gap-2 mb-3 text-slate-900"><div class="nav-logo-circle w-7 h-7 rounded-full border-2 border-current flex items-center justify-center"><div class="w-6 h-6 rounded-full flex items-center justify-center"><div class="w-5 h-5 rounded-full border-2 border-current flex items-center justify-center"></div></div></div><span class="font-bold font-logo text-xl inline-block transform -translate-y-[2.2px]">osmera</span></div>
+                    <p class="space-y-0.5 text-sm text-slate-600 font-medium max-w-xs">Intelligente Dienstplanung und Ausfallmanagement für Kliniken.<br>Die nahtlose Erweiterung für Ihr<br>bestehendes Dienstplanprogramm.</p>
+                </div>
+                <div>
+                    <h4 class="text-slate-900 font-bold mb-3 text-sm uppercase tracking-wider">Kontakt</h4>
+                    <ul class="space-y-2 text-sm text-slate-600 font-medium">
+                        <li>Lars Kutsche | Development</li>
+                        <li>Jonas Köhl | CRM</li>
+                        <li class="pt-2"><a href="mailto:kontakt@osmera.de" class="text-osmera-blue hover:underline">kontakt@osmera.de</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-slate-900 font-bold mb-3 text-sm uppercase tracking-wider">Rechtliches</h4>
+                    <ul class="space-y-2 text-sm text-slate-600 font-medium">
+                        <li><a href="/impressum.html" class="hover:text-osmera-blue transition-colors">Impressum</a></li>
+                        <li><a href="/datenschutz.html" class="hover:text-osmera-blue transition-colors">Datenschutz</a></li>
+                        <li class="font-logo pt-2 text-slate-400 inline-block transform -translate-y-[2px]">osmera</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-200/70 pt-4 flex justify-between items-center text-xs text-slate-400 font-medium">
+                <p>&copy; 2026 <span class="font-logo text-sm">osmera</span>. Alle Rechte vorbehalten.</p>
+            </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/seite-recht.js"></script>
+</body>
+</html>
