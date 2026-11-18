@@ -5,38 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>osmera | Intelligente Dienstplanung per Add-on</title>
 
-    <!-- Fonts & Icons -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Schriften (selbst gehostet) & Icons -->
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        logo: ['Urbanist', 'sans-serif'],
-                    },
-                    colors: {
-                        osmera: {
-                            dark: '#0f172a',
-                            darker: '#020617',
-                            light: '#f8fafc',
-                            blue: '#0284c7',
-                            bluelight: '#e0f2fe',
-                            accent: '#38bdf8'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
     <style>
         body {
             -webkit-font-smoothing: antialiased;
@@ -245,6 +219,8 @@
             .expand-card .expand-body, .expand-card .expand-chevron { transition: none; }
         }
     </style>
+    <!-- Tailwind CSS (kompiliert mit "npm run build:css", siehe tailwind.config.js) -->
+    <link rel="stylesheet" href="css/tailwind.css">
 </head>
 <body class="font-sans text-slate-800 selection:bg-osmera-blue selection:text-white">
 

@@ -1,0 +1,13 @@
+{
+  "name": "osmera-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Statische osmera-Website. Tailwind CSS wird zu css/tailwind.css kompiliert (kein CDN im Betrieb).",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
